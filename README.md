@@ -1,4 +1,5 @@
-<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/8c185d44-01a4-4338-83be-b4e7adf77571" />
+<img width="1915" height="935" alt="image" src="https://github.com/user-attachments/assets/f3dc5aea-0289-41e4-a706-340920add596" />
+
 
 # Credit Risk Modelling & Borrower Delinquency Prediction
 
