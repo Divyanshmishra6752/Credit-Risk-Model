@@ -1,3 +1,5 @@
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/8c185d44-01a4-4338-83be-b4e7adf77571" />
+
 # Credit Risk Modelling & Borrower Delinquency Prediction
 
 A machine learning project focused on identifying borrowers with an elevated risk of serious credit delinquency within a two-year period. The project combines credit-risk modelling, probability calibration, threshold optimization, cost-sensitive evaluation and an interactive Streamlit dashboard.
